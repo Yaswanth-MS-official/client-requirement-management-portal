@@ -43,7 +43,7 @@ export const DocumentsPage = () => {
   }, [page, projectFilter]);
 
   useEffect(() => {
-    api.get('/projects?limit=100').then((r) => setProjects(r.data.data || [])).catch(() => {});
+    api.get('/projects?limit=100').then((r) => setProjects(r.data.data || [])).catch(() => { });
   }, []);
 
   const handleUpload = async (e) => {
